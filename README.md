@@ -1,6 +1,6 @@
 ### Hi there, I'm Amit 👋 
 
-- 🌱 Learning...
+- 🌱 Buiding AI agents and enterprise solutions with AI...
 
 
 
